@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная - Портфолио</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+        }
+
+        .profile-photo {
+            border: 4px solid #667eea;
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .profile-photo:hover {
+            transform: scale(1.05);
+        }
+
+        .skill-tag {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 14px;
+            box-shadow: 0 4px 15px rgba(79, 172, 254, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .skill-tag:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(79, 172, 254, 0.4);
+        }
+
+        .experience-card {
+            border-left: 4px solid #667eea;
+            transition: transform 0.3s ease;
+        }
+
+        .experience-card:hover {
+            transform: translateX(5px);
+        }
+
+        .nav-link {
+            transition: all 0.3s ease;
+            border-radius: 25px;
+        }
+
+        .nav-link:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 4px solid #667eea;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15) !important;
+        }
+
+        .progress-bar-animated {
+            animation: progress-animation 2s ease-in-out;
+        }
+
+        @keyframes progress-animation {
+            from {
+                width: 0%;
+            }
+        }
+
+        .floating-card {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+    <div class="container-fluid p-0">
+        <header class="gradient-bg text-white py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-8">
+                        <h1 class="display-5 fw-bold mb-2">Мой Портфолио</h1>
+                        <p class="lead mb-3 opacity-85">Студент разработчик | Фуллстек разработка</p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="badge bg-light text-primary fs-6">ЭФБО-14-24</span>
+                            <span class="badge bg-white text-dark fs-6">Фронтенд</span>
+                            <span class="badge bg-white text-dark fs-6">Бэкэнд</span>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center text-md-end">
+                        <div class="floating-card">
+                            <i class="bi bi-code-slash display-1 opacity-75"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+            <div class="container">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">
+                                <i class="bi bi-house me-1"></i>Главная
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/news.html">
+                                <i class="bi bi-newspaper me-1"></i>Новости
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/practices.html">
+                                <i class="bi bi-code-slash me-1"></i>Практики
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/goods.html">
+                                <i class="bi bi-cart me-1"></i>Товары
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/contacts.html">
+                                <i class="bi bi-telephone me-1"></i>Контакты
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="navbar-text">
+                        <small class="text-light opacity-75">Бутенко Алексей Дмитриевич</small>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <main class="container my-5">
+            <section class="mb-5">
+                <div class="card shadow-lg border-0 overflow-hidden">
+                    <div class="card-body p-0">
+                        <div class="row g-0 align-items-stretch">
+                            <div
+                                class="col-md-4 bg-primary text-white p-4 d-flex align-items-center justify-content-center">
+                                <div class="text-center">
+                                    <img src="images/i.jpg" alt="Фото студента"
+                                        class="profile-photo img-fluid rounded-circle mb-3"
+                                        style="width: 200px; height: 200px; object-fit: cover;">
+                                    <h3 class="h5 mb-1">Бутенко Алексей Дмитриевич</h3>
+                                </div>
+                            </div>
+                            <div class="col-md-8 p-4">
+                                <div class="row h-100">
+                                    <div class="col-12">
+                                        <h2 class="text-primary mb-3">Студент разработчик</h2>
+                                        <div class="mb-4">
+                                            <p class="mb-2">
+                                                <i class="bi bi-bookmark-check-fill text-primary me-2"></i>
+                                                <strong>Группа:</strong> ЭФБО-14-24
+                                            </p>
+                                            <p class="mb-2">
+                                                <i class="bi bi-briefcase text-primary me-2"></i>
+                                                <strong>Специализация:</strong> Фуллстек разработка
+                                            </p>
+                                            <p class="mb-0">
+                                                <i class="bi bi-geo-alt text-primary me-2"></i>
+                                                <strong>Статус:</strong> Активный поиск стажировки
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 mt-auto">
+                                        <div class="d-flex gap-2 flex-wrap">
+                                            <span class="skill-tag">HTML/CSS</span>
+                                            <span class="skill-tag">JavaScript</span>
+                                            <span class="skill-tag">Bootstrap</span>
+                                            <span class="skill-tag">React</span>
+                                            <span class="skill-tag">Node.js</span>
+                                            <span class="skill-tag">MongoDB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-5">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-light py-3">
+                        <h3 class="card-title h5 mb-0">
+                            <i class="bi bi-person-badge text-primary me-2"></i>
+                            Обо мне
+                        </h3>
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="row">
+                            <div class="col-lg-8">
+                                <p class="lead text-muted mb-4">
+                                    Я увлекаюсь веб-разработкой и изучаю современные технологии.
+                                    В свободное время занимаюсь созданием пет-проектов и изучаю новые фреймворки.
+                                </p>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="d-flex align-items-center mb-3">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                            <span>Фронтенд разработка</span>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                            <span>UX/UI дизайн</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="d-flex align-items-center mb-3">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                            <span>Мобильная разработка</span>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                            <span>Базы данных</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="card bg-primary text-white h-100">
+                                    <div class="card-body text-center d-flex flex-column justify-content-center">
+                                        <i class="bi bi-lightbulb display-4 mb-3"></i>
+                                        <h5>Моя цель</h5>
+                                        <p class="mb-0 small opacity-85">
+                                            Создание качественных и удобных пользовательских интерфейсов
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-5">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-light py-3">
+                        <h3 class="card-title h5 mb-0">
+                            <i class="bi bi-tools text-primary me-2"></i>
+                            Мои навыки
+                        </h3>
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-4">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="fw-bold">HTML/CSS</span>
+                                        <span class="text-primary fw-bold">90%</span>
+                                    </div>
+                                    <div class="progress" style="height: 10px;">
+                                        <div class="progress-bar bg-primary progress-bar-animated" style="width: 90%">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mb-4">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="fw-bold">JavaScript</span>
+                                        <span class="text-success fw-bold">75%</span>
+                                    </div>
+                                    <div class="progress" style="height: 10px;">
+                                        <div class="progress-bar bg-success progress-bar-animated" style="width: 75%">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-4">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="fw-bold">Bootstrap</span>
+                                        <span class="text-info fw-bold">85%</span>
+                                    </div>
+                                    <div class="progress" style="height: 10px;">
+                                        <div class="progress-bar bg-info progress-bar-animated" style="width: 85%">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mb-4">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="fw-bold">React</span>
+                                        <span class="text-warning fw-bold">70%</span>
+                                    </div>
+                                    <div class="progress" style="height: 10px;">
+                                        <div class="progress-bar bg-warning progress-bar-animated" style="width: 70%">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-5">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-light py-3">
+                        <h3 class="card-title h5 mb-0">
+                            <i class="bi bi-folder-fill text-primary me-2"></i>
+                            Мои проекты
+                        </h3>
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="row g-4">
+                            <div class="col-md-4">
+                                <div class="card h-100 project-card border-0 shadow-sm">
+                                    <img src="images/diploma.webp" class="card-img-top" alt="Личный сайт"
+                                        style="height: 200px; object-fit: cover;">
+                                    <div class="card-body d-flex flex-column">
+                                        <h5 class="card-title text-primary">Личный сайт</h5>
+                                        <p class="card-text text-muted flex-grow-1">
+                                            Сайт-портфолио на HTML, CSS и Bootstrap с адаптивным дизайном.
+                                        </p>
+                                        <div class="mb-2">
+                                            <span class="badge bg-primary">HTML</span>
+                                            <span class="badge bg-primary">CSS</span>
+                                            <span class="badge bg-primary">Bootstrap</span>
+                                        </div>
+                                        <button class="btn btn-outline-primary btn-sm mt-auto"
+                                            onclick="window.location.href='index.html'">
+                                            <i class="bi bi-eye me-1"></i>Посмотреть
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card h-100 project-card border-0 shadow-sm">
+                                    <img src="images/unnamed.png" class="card-img-top" alt="Todo приложение"
+                                        style="height: 200px; object-fit: cover;">
+                                    <div class="card-body d-flex flex-column">
+                                        <h5 class="card-title text-primary">Todo приложение</h5>
+                                        <p class="card-text text-muted flex-grow-1">
+                                            Приложение для управления задачами с использованием JavaScript.
+                                        </p>
+                                        <div class="mb-2">
+                                            <span class="badge bg-success">JavaScript</span>
+                                            <span class="badge bg-success">LocalStorage</span>
+                                        </div>
+                                         <button class="btn btn-outline-primary btn-sm mt-auto"
+                                            onclick="window.location.href='index.html'">
+                                            <i class="bi bi-eye me-1"></i>Посмотреть
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card h-100 project-card border-0 shadow-sm">
+                                    <img src="images/online-shopping.jpg" class="card-img-top" alt="Интернет-магазин"
+                                        style="height: 200px; object-fit: cover;">
+                                    <div class="card-body d-flex flex-column">
+                                        <h5 class="card-title text-primary">Интернет магазин</h5>
+                                        <p class="card-text text-muted flex-grow-1">
+                                            Прототип интернет-магазина с корзиной товаров и фильтрацией.
+                                        </p>
+                                        <div class="mb-2">
+                                            <span class="badge bg-info">React</span>
+                                            <span class="badge bg-info">API</span>
+                                        </div>
+                                         <button class="btn btn-outline-primary btn-sm mt-auto"
+                                            onclick="window.location.href='pages/goods.html'">
+                                            <i class="bi bi-eye me-1"></i>Посмотреть
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-5">
+                <div class="card gradient-bg text-white border-0 shadow-lg">
+                    <div class="card-body p-5 text-center">
+                        <h3 class="card-title h2 mb-3">Готовы к сотрудничеству?</h3>
+                        <p class="card-text lead mb-4 opacity-85">
+                            Давайте создадим что-то удивительное вместе!
+                        </p>
+                        <div class="d-flex flex-wrap justify-content-center gap-3">
+                            <a href="pages/contacts.html" class="btn btn-light btn-lg px-4">
+                                <i class="bi bi-telephone me-2"></i>Связаться
+                            </a>
+                            <a href="pages/goods.html" class="btn btn-outline-light btn-lg px-4">
+                                <i class="bi bi-cart me-2"></i>Мои товары
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="bg-dark text-white py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 mb-4 mb-md-0">
+                        <h5 class="text-primary mb-3">Мой Портфолио</h5>
+                        <p class="text-light opacity-75 mb-3">
+                            Сайт-портфолио студента разработчика. Демонстрация навыков и проектов.
+                        </p>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="text-white opacity-75 hover-primary">
+                                <i class="bi bi-github fs-5"></i>
+                            </a>
+                            <a href="#" class="text-white opacity-75 hover-primary">
+                                <i class="bi bi-telegram fs-5"></i>
+                            </a>
+                            <a href="#" class="text-white opacity-75 hover-primary">
+                                <i class="bi bi-envelope fs-5"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4 mb-md-0">
+                        <h6 class="text-primary mb-3">Навигация</h6>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><a href="index.html"
+                                    class="text-white opacity-75 text-decoration-none">Главная</a></li>
+                            <li class="mb-2"><a href="pages/news.html"
+                                    class="text-white opacity-75 text-decoration-none">Новости</a></li>
+                            <li class="mb-2"><a href="pages/practices.html"
+                                    class="text-white opacity-75 text-decoration-none">Практики</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <h6 class="text-primary mb-3">Контакты</h6>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <i class="bi bi-envelope me-2 text-primary"></i>
+                                <a href="mailto:example@mail.ru"
+                                    class="text-white opacity-75 text-decoration-none">example@mail.ru</a>
+                            </li>
+                            <li class="mb-2">
+                                <i class="bi bi-telephone me-2 text-primary"></i>
+                                <a href="tel:+79999999999" class="text-white opacity-75 text-decoration-none">+7 (999)
+                                    999-99-99</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="my-4 bg-light opacity-25">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="mb-0 text-light opacity-75">&copy; 2024 Портфолио студента. Все права защищены.</p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <a href="pages/contacts.html" class="text-white text-decoration-none me-3">Контакты</a>
+                        <a href="#" class="text-white text-decoration-none">Политика конфиденциальности</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
